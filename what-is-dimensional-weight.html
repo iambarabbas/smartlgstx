@@ -26,8 +26,8 @@
     </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>What Is Dimensional Weight (DIM Weight)? The Complete Guide | Smart LGSTX</title>
-  <meta name="description" content="Dimensional weight explained: how UPS and FedEx calculate DIM weight, when it applies, and how to reduce your DIM weight charges." />
+  <title>Dimensional Weight Formula: UPS &amp; FedEx 139 Divisor | Smart LGSTX</title>
+  <meta name="description" content="Dimensional weight = L × W × H ÷ 139 for UPS Daily Rates and FedEx. See the formula, a table of common box sizes, worked examples and 5 ways to pay less." />
   <link rel="canonical" href="https://www.smartlgstx.com/what-is-dimensional-weight" />
   <meta name="robots" content="index, follow" />
   <link rel="preload" href="/fonts/inter-v20-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,8 +38,8 @@
     "@graph": [
       {
         "@type": "Article",
-        "headline": "What Is Dimensional Weight (DIM Weight)? The Complete Guide",
-        "description": "Dimensional weight explained: how UPS and FedEx calculate DIM weight, when it applies, and how to reduce your DIM weight charges.",
+        "headline": "Dimensional Weight Formula: How UPS and FedEx Calculate DIM Weight",
+        "description": "Dimensional weight = L × W × H ÷ 139 for UPS Daily Rates and FedEx. See the formula, a table of common box sizes, worked examples and 5 ways to pay less.",
         "url": "https://www.smartlgstx.com/what-is-dimensional-weight",
         "author": {"@type": "Organization", "name": "Smart LGSTX"},
         "publisher": {"@type": "Organization", "name": "Smart LGSTX", "url": "https://www.smartlgstx.com/"}
@@ -60,7 +60,7 @@
           {
             "@type": "Question",
             "name": "What is the DIM factor for UPS and FedEx?",
-            "acceptedAnswer": {"@type": "Answer", "text": "For domestic US shipments, both UPS and FedEx use a DIM factor of 139. For international shipments, the standard DIM factor is 166. Some high-volume shippers negotiate a higher DIM factor in their carrier agreements, reducing their calculated DIM weight."}
+            "acceptedAnswer": {"@type": "Answer", "text": "UPS Daily Rates and FedEx use a DIM factor of 139. UPS Retail Rates use 166. Some high-volume shippers negotiate a higher DIM factor in their carrier agreements, reducing their calculated DIM weight."}
           },
           {
             "@type": "Question",
@@ -102,6 +102,10 @@
     .dim-factor-card .label { font-size: 13px; color: #94A3B8; }
     .tip-item { display: flex; gap: 16px; margin-bottom: 20px; padding: 20px; background: rgba(255,255,255,0.03); border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); }
     .tip-num { min-width: 36px; height: 36px; background: rgba(250,220,97,0.15); border: 1px solid rgba(250,220,97,0.3); color: #FADC61; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; }
+    .dim-table th { background: rgba(255,255,255,0.08); color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+    .dim-table td { padding: 10px 14px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+    .dim-table td { white-space: nowrap; }
+    @media (max-width: 640px) { .dim-table th, .dim-table td { padding: 9px 6px; } }
     .faq-item { padding: 24px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; margin-bottom: 16px; }
     .faq-q { font-size: 17px; font-weight: 600; color: #fff; margin-bottom: 10px; }
     .faq-a { font-size: 15px; color: #CBD5E1; }
@@ -194,13 +198,55 @@ fbq('track', 'PageView');
 <!-- Hero -->
 <section style="padding:80px 40px 60px;text-align:center;">
   <div class="container" style="padding:0;">
-    <div class="badge">Complete Guide · Updated 2026</div>
-    <h1 style="font-size:clamp(28px,4vw,46px);font-weight:800;margin-bottom:20px;letter-spacing:-0.03em;">What Is Dimensional Weight (DIM Weight)?</h1>
-    <p style="font-size:18px;color:#94A3B8;max-width:620px;margin:0 auto 32px;">How UPS and FedEx calculate DIM weight, when it applies, worked examples, and 5 ways to reduce your DIM charges.</p>
+    <div class="badge">Complete Guide · Updated December 2026</div>
+    <h1 style="font-size:clamp(28px,4vw,46px);font-weight:800;margin-bottom:20px;letter-spacing:-0.03em;">Dimensional Weight Formula: How UPS and FedEx Calculate DIM Weight</h1>
+    <p style="font-size:18px;color:#94A3B8;max-width:620px;margin:0 auto 32px;">Multiply length × width × height in inches, divide by 139, and round up. If that beats the scale weight, that is what you pay for.</p>
   </div>
 </section>
 
 <div class="container">
+
+  <!-- The Formula -->
+  <div class="card">
+    <h2 style="font-size:22px;margin-bottom:20px;">The DIM Weight Formula</h2>
+    <div class="formula-box">
+      <div class="formula">(L × W × H) ÷ DIM Factor = DIM Weight</div>
+      <div class="formula-sub">Round each side up to the next whole inch first. Round the answer up to the next whole pound. You pay for whichever is greater: DIM weight or actual weight.</div>
+    </div>
+    <p style="margin-bottom:16px;">The DIM Factor is a constant divisor set by the carrier. A higher DIM Factor produces a lower DIM weight, which is better for the shipper. Here are the current standard DIM Factors:</p>
+    <div class="dim-factors">
+      <div class="dim-factor-card">
+        <div class="num">139</div>
+        <div class="label">UPS Daily Rates<br>(business accounts)</div>
+      </div>
+      <div class="dim-factor-card">
+        <div class="num">139</div>
+        <div class="label">FedEx<br>(standard rates)</div>
+      </div>
+      <div class="dim-factor-card">
+        <div class="num">166</div>
+        <div class="label">UPS Retail Rates<br>(paid at the counter)</div>
+      </div>
+    </div>
+    <p style="color:#94A3B8;font-size:14px;">Note: Some negotiated carrier agreements include a higher DIM Factor (166 or even 194 domestically) for large-volume shippers. This is one of the highest-value terms to negotiate in your carrier contract.</p>
+    <h3 style="font-size:18px;margin:24px 0 8px;">DIM Weight for Common Box Sizes</h3>
+    <div style="overflow-x:auto;">
+    <table style="width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;" class="dim-table">
+      <thead><tr><th>Box (inches)</th><th>Cubic inches</th><th>Bills as (÷ 139)</th><th>Bills as (÷ 166)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>10 × 8 × 6</strong></td><td>480</td><td>4 lbs</td><td>3 lbs</td></tr>
+        <tr><td><strong>12 × 10 × 8</strong></td><td>960</td><td>7 lbs</td><td>6 lbs</td></tr>
+        <tr><td><strong>12 × 12 × 12</strong></td><td>1,728</td><td>13 lbs</td><td>11 lbs</td></tr>
+        <tr><td><strong>16 × 12 × 10</strong></td><td>1,920</td><td>14 lbs</td><td>12 lbs</td></tr>
+        <tr><td><strong>18 × 14 × 12</strong></td><td>3,024</td><td>22 lbs</td><td>19 lbs</td></tr>
+        <tr><td><strong>20 × 16 × 14</strong></td><td>4,480</td><td>33 lbs</td><td>27 lbs</td></tr>
+        <tr><td><strong>24 × 18 × 18</strong></td><td>7,776</td><td>56 lbs</td><td>47 lbs</td></tr>
+        <tr><td><strong>30 × 20 × 16</strong></td><td>9,600</td><td>70 lbs</td><td>58 lbs</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="color:#94A3B8;font-size:14px;">If the box weighs more than the number shown, you pay for the actual weight instead.</p>
+  </div>
 
   <!-- What is DIM weight -->
   <div class="card">
@@ -208,31 +254,6 @@ fbq('track', 'PageView');
     <p style="margin-bottom:14px;">Dimensional weight (also called DIM weight, volumetric weight, or cubed weight) is a pricing method used by UPS, FedEx, and most other major carriers that charges you based on a package's <em>volume</em>, not just its physical weight. The idea is straightforward: a carrier's trucks and aircraft have a fixed amount of space. A lightweight package that takes up a large amount of that space costs the carrier real money in capacity, even if the package itself barely registers on a scale.</p>
     <p style="margin-bottom:14px;">Before 2015, DIM weight pricing for domestic UPS and FedEx shipments only applied to packages above a certain size threshold. Starting January 1, 2015, both carriers eliminated the threshold: DIM weight pricing now applies to virtually all domestic packages. This was a major shift that significantly increased shipping costs for businesses with "light but large" product profiles: think pillows, pet beds, foam packaging, balloons, large clothing items, or anything shipped in oversized cartons.</p>
     <p>In practice, DIM weight pricing means you might pay for 22 lbs of shipping weight on a package that physically weighs 4 lbs, if the box is large enough. Understanding how this calculation works and how to manage it is essential for any business that ships product.</p>
-  </div>
-
-  <!-- The Formula -->
-  <div class="card">
-    <h2 style="font-size:22px;margin-bottom:20px;">The DIM Weight Formula</h2>
-    <div class="formula-box">
-      <div class="formula">(L × W × H) ÷ DIM Factor = DIM Weight</div>
-      <div class="formula-sub">Measure in inches. Round up to the next whole pound. Use whichever is greater: DIM weight or actual weight.</div>
-    </div>
-    <p style="margin-bottom:16px;">The DIM Factor is a constant divisor set by the carrier. A higher DIM Factor produces a lower DIM weight, which is better for the shipper. Here are the current standard DIM Factors:</p>
-    <div class="dim-factors">
-      <div class="dim-factor-card">
-        <div class="num">139</div>
-        <div class="label">UPS Domestic<br>(standard packages)</div>
-      </div>
-      <div class="dim-factor-card">
-        <div class="num">139</div>
-        <div class="label">FedEx Domestic<br>(standard packages)</div>
-      </div>
-      <div class="dim-factor-card">
-        <div class="num">166</div>
-        <div class="label">UPS &amp; FedEx International<br>(most services)</div>
-      </div>
-    </div>
-    <p style="color:#94A3B8;font-size:14px;">Note: Some negotiated carrier agreements include a higher DIM Factor (166 or even 194 domestically) for large-volume shippers. This is one of the highest-value terms to negotiate in your carrier contract.</p>
   </div>
 
   <!-- Worked Example -->
@@ -269,7 +290,7 @@ fbq('track', 'PageView');
       <li>If actual weight (7 lbs) &gt; DIM weight (5 lbs) → you pay for 7 lbs</li>
       <li>If DIM weight (12 lbs) &gt; actual weight (3 lbs) → you pay for 12 lbs</li>
     </ul>
-    <p style="margin-bottom:14px;">Both UPS and FedEx apply DIM pricing to ground and express domestic services. International services use the 166 DIM factor by default. The calculation happens automatically when you print a label. Carriers also have dimensioning equipment at their facilities that can capture measurements and apply DIM weight retroactively as an adjustment if the declared dimensions were incorrect.</p>
+    <p style="margin-bottom:14px;">Both UPS and FedEx apply DIM pricing to ground and express domestic services. At UPS the divisor depends on the rate type, 139 for Daily Rates and 166 for Retail Rates, so check which one your account is on. The calculation happens automatically when you print a label. Carriers also have dimensioning equipment at their facilities that can capture measurements and apply DIM weight retroactively as an adjustment if the declared dimensions were incorrect.</p>
     <div class="callout">
       <h3>⚠️ Carrier Dimensioning Equipment</h3>
       <p style="color:#CBD5E1;">Modern UPS and FedEx facilities use automated dimensioning cameras and scales that capture package measurements as they move through sorting. If your declared dimensions differ from measured dimensions, a DIM weight adjustment can appear on a future invoice, weeks after shipping. Accurate label dimensions are essential to avoid adjustment chargebacks.</p>
@@ -283,7 +304,7 @@ fbq('track', 'PageView');
     <div style="counter-reset: steps;">
       <div class="tip-item">
         <div class="tip-num">1</div>
-        <div><strong style="color:#fff;">Measure accurately: outside dimensions.</strong><p style="margin-top:6px;font-size:14px;color:#94A3B8;">Use a tape measure on the longest side (Length), the next longest (Width), and the shortest (Height) of the outer carton, not the product itself. Round each measurement up to the nearest inch.</p></div>
+        <div><strong style="color:#fff;">Measure accurately: outside dimensions.</strong><p style="margin-top:6px;font-size:14px;color:#94A3B8;">Use a tape measure on the longest side (Length), the next longest (Width), and the shortest (Height) of the outer carton, not the product itself. Round each side up to the next whole inch: 12.1 inches counts as 13.</p></div>
       </div>
       <div class="tip-item">
         <div class="tip-num">2</div>
@@ -365,7 +386,7 @@ fbq('track', 'PageView');
 
     <div class="faq-item">
       <div class="faq-q">Q: What is the DIM factor for UPS and FedEx?</div>
-      <div class="faq-a">The standard DIM factor for domestic US shipments is 139 for both UPS and FedEx. For international shipments, the standard factor is 166. High-volume shippers can negotiate a higher domestic DIM factor (such as 166 or 194) in their carrier contracts, which reduces the DIM weight calculated for every qualifying package.</div>
+      <div class="faq-a">The standard DIM factor is 139 for UPS Daily Rates and for FedEx. UPS Retail Rates use 166. High-volume shippers can negotiate a higher domestic DIM factor (such as 166 or 194) in their carrier contracts, which reduces the DIM weight calculated for every qualifying package.</div>
     </div>
 
     <div class="faq-item">
